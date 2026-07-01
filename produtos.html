@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos - BellaStore</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1 class="logo">BellaStore</h1>
+
+<nav>
+<a href="index.html">Início</a>
+<a href="produtos.html">Produtos</a>
+<a href="sobre.html">Sobre</a>
+<a href="contato.html">Contato</a>
+<a href="carrinho.html">🛒 Carrinho (<span id="contador">0</span>)</a>
+</nav>
+
+</header>
+
+<section class="pagina">
+
+<h2 class="titulo">Nossos Produtos</h2>
+
+<div class="produtos">
+
+<div class="produto">
+<img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=800" alt="Fone Bluetooth">
+<h3>🎧 Fone Bluetooth</h3>
+<p>Som de alta qualidade.</p>
+<span class="preco">R$ 199,90</span>
+<button onclick="adicionarCarrinho('Fone Bluetooth',199.90)">
+Adicionar ao Carrinho
+</button>
+</div>
+
+<div class="produto">
+<img src="https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=800" alt="Teclado">
+<h3>⌨️ Teclado Gamer</h3>
+<p>Teclado mecânico RGB.</p>
+<span class="preco">R$ 249,90</span>
+<button onclick="adicionarCarrinho('Teclado Gamer',249.90)">
+Adicionar ao Carrinho
+</button>
+</div>
+
+<div class="produto">
+<img src="https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=800" alt="Mouse">
+<h3>🖱️ Mouse Gamer</h3>
+<p>Alta precisão.</p>
+<span class="preco">R$ 149,90</span>
+<button onclick="adicionarCarrinho('Mouse Gamer',149.90)">
+Adicionar ao Carrinho
+</button>
+</div>
+
+<div class="produto">
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=800" alt="Celular">
+<h3>📱 Smartphone</h3>
+<p>128GB • 8GB RAM.</p>
+<span class="preco">R$ 2.199,90</span>
+<button onclick="adicionarCarrinho('Smartphone',2199.90)">
+Adicionar ao Carrinho
+</button>
+</div>
+
+<div class="produto">
+<img src="https://images.unsplash.com/photo-1517336714739-489689fd1ca8?w=800" alt="Notebook">
+<h3>💻 Notebook</h3>
+<p>Intel Core i7 • SSD 512GB.</p>
+<span class="preco">R$ 4.299,90</span>
+<button onclick="adicionarCarrinho('Notebook',4299.90)">
+Adicionar ao Carrinho
+</button>
+</div>
+
+<div class="produto">
+<img src="https://images.unsplash.com/photo-1585298723682-7115561c51b7?w=800" alt="Smartwatch">
+<h3>⌚ Smartwatch</h3>
+<p>Monitoramento de saúde.</p>
+<span class="preco">R$ 699,90</span>
+<button onclick="adicionarCarrinho('Smartwatch',699.90)">
+Adicionar ao Carrinho
+</button>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 BellaStore - Todos os direitos reservados.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
